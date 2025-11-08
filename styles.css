@@ -1,0 +1,652 @@
+/* Reset + base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+.logo {
+  width: 200px;
+  max-width: 90%;
+  margin-bottom: 20px;
+}
+
+/* Header / Hero section */
+.hero {
+  background: url("https://upload.wikimedia.org/wikipedia/commons/f/f0/Metallica_Live_2008-10-04_01.jpg")
+    no-repeat center center/cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 5px black;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+/* Navigation */
+nav {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #f5f5f5;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e50914;
+}
+
+/* Sections */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e50914;
+}
+
+section p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.band-pic {
+  margin-top: 25px;
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+  transition: transform 0.3s ease;
+}
+.band-pic:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: gray;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+    padding: 10px 15px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 8px 0;
+  }
+
+  section {
+    padding: 30px 15px;
+  }
+}
+
+/* About page */
+
+.sub-hero {
+  background: url("https://upload.wikimedia.org/wikipedia/commons/7/7e/Metallica_Live_2008-10-04_02.jpg")
+    no-repeat center center/cover;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 5px black;
+}
+
+.sub-hero h1 {
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.about-section {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #e50914;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #b20710;
+}
+
+.hidden {
+  display: none;
+}
+
+nav a.active {
+  color: #e50914;
+}
+
+/* Music Page */
+
+.music_hero {
+  background: url("https://upload.wikimedia.org/wikipedia/commons/3/3c/Metallica_Live_2008-10-04_03.jpg")
+    no-repeat center center/cover;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 5px black;
+}
+
+.music_hero h1 {
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px 25px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+}
+
+.music_hero p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  background: rgba(0,0,0,0.4);
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+.music_hero audio {
+  width: 100%;
+  max-width: 500px;
+  outline: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .music_hero h1 {
+    font-size: 2rem;
+    padding: 10px 15px;
+  }
+
+  .music_hero p {
+    font-size: 1rem;
+    padding: 6px 10px;
+  }
+}
+
+.track-listing {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.track {
+  background: #1a1a1a;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  text-align: left;
+}
+
+.track h3 {
+  margin-bottom: 10px;
+  color: #e50914;
+}
+
+.track audio {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Links for track download/stream */
+.track div a {
+  color: #f5f5f5;
+  margin-right: 15px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.track div a:hover {
+  color: #e50914;
+}
+
+/* Album Showcase */
+.album-showcase {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.album-showcase h2 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #e50914;
+}
+
+.album {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease;
+}
+
+.album:hover {
+  transform: scale(1.05);
+}
+
+.album img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.album h3 {
+  color: #e50914;
+  margin-bottom: 5px;
+}
+
+.album p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.album a {
+  background: #e50914;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.album a:hover {
+  background: #b20710;
+}
+
+/* Music Video Section */
+.music-video iframe {
+  max-width: 100%;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+}
+
+.music-video p {
+  font-size: 1.1rem;
+}
+
+/* Merchandise Section */
+.merchandise {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.merchandise h2 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #e50914;
+}
+
+.product {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product p {
+  margin-bottom: 10px;
+}
+
+.product a {
+  background: #e50914;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.product a:hover {
+  background: #b20710;
+}
+
+/* Currently Playing Track Highlight */
+.track.playing {
+  border: 2px solid #1DB954;
+  background-color: #222;
+}
+
+/* Tour page */
+
+.tour_hero {
+    background: url("https://upload.wikimedia.org/wikipedia/commons/8/86/Metallica_Live_2008-10-04_04.jpg")
+        no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+    padding: 40px 20px;
+    gap: 10px;
+}
+
+.tour_hero h1 {
+    font-size: 2.5rem;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
+.tour_hero p {
+    font-size: 1.2rem;
+    background: rgba(0,0,0,0.4);
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+
+/* Tour Dates Section */
+.tour-dates {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.tour-dates h2 {
+    color: #e50914;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.tour-card {
+    background: #1a1a1a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease;
+}
+
+.tour-card:hover {
+    transform: scale(1.03);
+}
+
+.tour-card h3 {
+    color: #e50914;
+    margin-bottom: 5px;
+}
+
+.tour-card p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.tour-card a {
+    background: #e50914;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.tour-card a:hover {
+    background: #b20710;
+}
+
+/* Sold Out Label */
+.sold-out {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #555;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tour_hero h1 {
+        font-size: 2rem;
+        padding: 10px 15px;
+    }
+
+    .tour_hero p {
+        font-size: 1rem;
+        padding: 6px 10px;
+    }
+}
+
+
+/* Gallery page */
+.gallery_hero {
+  background: url("https://upload.wikimedia.org/wikipedia/commons/0/0d/Metallica_Live_2008-10-04_05.jpg")
+    no-repeat center center/cover;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+  padding: 40px 20px;
+  gap: 10px;
+}
+
+.gallery_hero h1 {
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+.gallery_hero p {
+  font-size: 1.2rem;
+  background: rgba(0,0,0,0.4);
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.9);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .gallery_hero h1 {
+    font-size: 2rem;
+    padding: 10px 15px;
+  }
+
+  .gallery_hero p {
+    font-size: 1rem;
+    padding: 6px 10px;
+  }
+}
+
+/* Contact page */
+
+.contact_hero {
+  background: url("https://upload.wikimedia.org/wikipedia/commons/2/2f/Metallica_Live_2008-10-04_04.jpg")
+    no-repeat center center/cover;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+  padding: 40px 20px;
+}
+
+.contact_hero h1 {
+  font-size: 2.5rem;
+  background: rgba(0,0,0,0.6);
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+.contact_hero p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  background: rgba(0,0,0,0.5);
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Contact + Ticket Sections */
+.contact-section, .ticket-section {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+  text-align: left;
+}
+
+.contact-section h2, .ticket-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #e50914;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea, form select {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: #fff;
+  font-size: 1rem;
+}
+
+form input:focus, form textarea:focus, form select:focus {
+  outline: 2px solid #e50914;
+}
+
+form button {
+  background: #e50914;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #b20710;
+}
